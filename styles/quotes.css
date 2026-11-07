@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background: url(../images/phase6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+
+main{
+    background: #000000b7;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.content{
+    width: 85vw;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content h2{
+    width: 100%;
+    font-size: 30px;
+    text-align: center;
+    animation: slideDown 2s ease;
+}
+
+@keyframes slideDown {
+    to{
+        transform: translateY(20px);
+    }
+}
+
+.content p{
+    font-size: 30px;
+    line-height: 40px;
+    text-align: center;
+    animation: appear 2s ease;
+}
+
+@keyframes appear {
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+}
+
+#ready{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    animation: slideUp 2s ease;
+}
+
+@keyframes slideUp {
+    from{
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+#ready img{
+    transform: rotate(90deg);
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    from{
+        transform: translateY(-20px) rotate(90deg);
+    }
+
+    to{
+        transform: translateY(0px) rotate(90deg);
+    }
+}

@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background: url(../images/phase5.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+    background: #0000009c;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    width: 80vw;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.content h2{
+    text-align: center;
+    line-height: 35px;
+    margin-bottom: 15px;
+}
+
+.content #firstChild{
+    animation: bounce 2s ease;
+}
+
+@keyframes bounce {
+    25%{
+        transform: translateY(10px);
+    }
+
+    50%{
+        transform: translateY(-10px);
+    }
+
+    75%{
+        transform: translateY(px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+#child2{
+    animation: bounce 2s ease;
+    animation-delay: 2s;
+}
+
+#child3{
+    animation: bounce 2s ease;
+    animation-delay: 4s;
+}
+
+#child4{
+    animation: bounce 2s ease;
+    animation-delay: 6s;
+}
+
+#closing{
+    margin-top: 50px;
+    text-align: center;
+}
+
+#closing span{
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 3px;
+}

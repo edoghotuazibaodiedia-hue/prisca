@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background: url(../images/phase1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+    background: #000000af;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    width: 85vw;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    animation: slideDown 1s ease;
+}
+
+@keyframes slideDown {
+    from{
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+}
+
+.content p{
+    font-size: 25px;
+}
+
+button{
+    width: 70%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background: #cc00d3;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    box-shadow: 0 0px 30px #f711ff;
+    animation: appear 2s ease;
+}
+
+@keyframes appear {
+    from{
+        opacity: 0;
+    }
+}
+
+#closing{
+    font-size: 18px;
+    text-align: center;
+    margin-top: 50px;
+    animation: slideUp 2s ease;
+}
+
+@keyframes slideUp {
+    from{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: poppins;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(../images/home.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+    background: #220e0e91;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+h3{
+    color: #fff;
+    font-family: poppins;
+    font-size: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: slideDown 2s ease;
+}
+
+@keyframes slideDown {
+    to{
+        transform: translateY(20px);
+    }
+}
+
+#para{
+    color: #fff;
+    font-size: 25px;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#made{
+    color: #fff;
+    font-size: 20px;
+}
+
+p{
+    animation: appear 2s ease;
+}
+
+@keyframes appear {
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+}
+
+button{
+    width: 60%;
+    background: #a30000;
+    color: #fff;
+    height: 40px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: none;
+    animation: slideUp 3s ease;
+}
+
+@keyframes slideUp {
+    to{
+        transform: translateY(-20px);
+    }
+}

@@ -1,0 +1,51 @@
+body{
+    background: url(../images/phase5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+}
+
+.content p{
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    animation: appear 2s ease;
+}
+
+@keyframes appear {
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+}
+
+#continue{
+    width: 70%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    color: #fff;
+    background: darkred;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    animation: slideUp 2s ease;
+}
+
+@keyframes slideUp {
+    from{
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
